@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores principales -->
+    <color name="colorPrimary">#107ee4</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+
+    <!-- Colores de fondo y texto -->
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorText">#00ffc8</color>
+
+    <!-- Colores personalizados del Navigation Drawer -->
+    <color name="colorDrawerBackground">#F5F5F5</color>
+    <color name="colorDrawerText">#333333</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
